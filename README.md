@@ -176,7 +176,7 @@ parse extras that are appended directly onto a wheel URL, so `...whl[all]`
 returns a 404:
 
 ```bash
-pip install "prism-code-review[all] @ https://github.com/Bibekbwn/prism-code-review/releases/download/v2.0.1/prism_code_review-2.0.1-py3-none-any.whl"
+pip install "prism-code-review[all] @ https://github.com/Bibekbwn/prism-code-review/releases/download/v2.0.2/prism_code_review-2.0.2-py3-none-any.whl"
 ```
 
 Both routes give the same package. To cut a new release, see
